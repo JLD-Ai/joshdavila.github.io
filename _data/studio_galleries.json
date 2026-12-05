@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Augmented Nature",
+    "interval": 7500,
+    "slides": [
+      {
+        "label": "Caddisfly case",
+        "img": "/assets/studio/case.webp"
+      },
+      {
+        "label": "Crimson pool",
+        "img": "/assets/studio/crimson-pool.webp"
+      },
+      {
+        "label": "Ochre passage",
+        "img": "/assets/studio/ochre-passage.webp"
+      },
+      {
+        "label": "Two pale leaves",
+        "img": "/assets/studio/two-pale-leaves.webp"
+      },
+      {
+        "label": "Nature’s self-portrait",
+        "img": "/assets/studio/self-portrait.webp"
+      },
+      {
+        "label": "Amber foliage",
+        "img": "/assets/studio/amber-foliage.webp"
+      },
+      {
+        "label": "White ridge",
+        "img": "/assets/studio/white-ridge.webp"
+      },
+      {
+        "label": "Branch in violet",
+        "img": "/assets/studio/branch-in-violet.webp"
+      },
+      {
+        "label": "Suspended canopy",
+        "img": "/assets/studio/suspended-canopy.webp"
+      },
+      {
+        "label": "Reflected tree",
+        "img": "/assets/studio/reflection.webp"
+      },
+      {
+        "label": "Waterline",
+        "img": "/assets/studio/waterline.webp"
+      },
+      {
+        "label": "Floating grove",
+        "img": "/assets/studio/floating-grove.webp"
+      },
+      {
+        "label": "Red aperture",
+        "img": "/assets/studio/red-aperture.webp"
+      },
+      {
+        "label": "Leaf outline",
+        "img": "/assets/studio/leaf-outline.webp"
+      }
+    ]
+  },
+  {
+    "title": "Cut & Grain",
+    "interval": 8600,
+    "slides": [
+      {
+        "label": "Walking figure",
+        "img": "/assets/studio/walking.webp",
+        "video": "/assets/studio/walking.mp4"
+      },
+      {
+        "label": "Red medallion",
+        "img": "/assets/studio/red-medallion.webp"
+      },
+      {
+        "label": "Lunar plain",
+        "img": "/assets/studio/lunar-plain.webp"
+      },
+      {
+        "label": "Passing profile",
+        "img": "/assets/studio/passing-profile.webp"
+      },
+      {
+        "label": "Citrus headdress",
+        "img": "/assets/studio/citrus-headdress.webp"
+      },
+      {
+        "label": "When Time Melts",
+        "img": "/assets/studio/when-time-melts.webp",
+        "video": "/assets/studio/time-melts.mp4"
+      },
+      {
+        "label": "Colour field",
+        "img": "/assets/studio/colour-field.webp"
+      },
+      {
+        "label": "Silver moons",
+        "img": "/assets/studio/silver-moons.webp"
+      },
+      {
+        "label": "Signal portrait",
+        "img": "/assets/studio/signal-portrait.webp"
+      },
+      {
+        "label": "Sliced still life",
+        "img": "/assets/studio/sliced-still-life.webp"
+      },
+      {
+        "label": "City fragments",
+        "img": "/assets/studio/city-fragments.webp"
+      },
+      {
+        "label": "Stitched face",
+        "img": "/assets/studio/stitched-face.webp"
+      },
+      {
+        "label": "Mechanical garden",
+        "img": "/assets/studio/mechanical-garden.webp"
+      },
+      {
+        "label": "Pigment field",
+        "img": "/assets/studio/pigment-field.webp"
+      }
+    ]
+  }
+]

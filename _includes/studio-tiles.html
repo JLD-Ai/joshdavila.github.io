@@ -1,0 +1,19 @@
+<div class="studio-grid">
+{% for gallery in site.data.studio_galleries %}
+<section class="studio-tile" data-interval="{{ gallery.interval }}" aria-label="{{ gallery.title | escape }}">
+  <div class="studio-stage">
+    {% for work in gallery.slides %}
+    <figure data-label="{{ work.label | escape }}"{% unless forloop.first %} hidden{% endunless %}>
+      {% if work.video %}<video muted playsinline preload="none" poster="{{ work.img | relative_url }}" src="{{ work.video | relative_url }}" aria-label="{{ work.label | escape }}"></video>
+      {% else %}<img src="{{ work.img | relative_url }}" alt="{{ work.label | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %}>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  <div class="studio-caption">
+    <div><h2>{{ gallery.title | escape }}</h2><p><span class="studio-number">1</span> / {{ gallery.slides.size }} · <span class="studio-label">{{ gallery.slides.first.label | escape }}</span></p></div>
+    <div class="studio-controls" hidden><button type="button" data-step="-1" aria-label="Previous artwork">←</button><button type="button" class="play-toggle">Pause</button><button type="button" data-step="1" aria-label="Next artwork">→</button></div>
+  </div>
+</section>
+{% endfor %}
+</div>
+<script src="{{ '/assets/studio/rotation.js' | relative_url }}" defer></script>

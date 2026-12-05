@@ -3,12 +3,11 @@ title: Works
 permalink: /works/
 description: Selected art projects and exhibitions by Josh Davila.
 ---
-<section class="hero">
-  <p class="eyebrow">Selected bodies of work</p>
-  <h1>Art as a study of representation, perception, and agency.</h1>
-</section>
+<h1 class="works-heading">Works</h1>
+{% include studio-tiles.html %}
 
 <section class="section">
+  <h2>Selected projects</h2>
   <div class="card-grid">
   {% for project in site.data.projects %}
     {% if project.status != "needs assets" and project.public != false %}

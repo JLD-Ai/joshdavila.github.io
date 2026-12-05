@@ -4,59 +4,59 @@
     "interval": 7500,
     "slides": [
       {
-        "label": "Caddisfly case",
+        "alt": "Caddisfly case",
         "img": "/assets/studio/case.webp"
       },
       {
-        "label": "Crimson pool",
+        "alt": "Crimson pool",
         "img": "/assets/studio/crimson-pool.webp"
       },
       {
-        "label": "Ochre passage",
+        "alt": "Ochre passage",
         "img": "/assets/studio/ochre-passage.webp"
       },
       {
-        "label": "Two pale leaves",
+        "alt": "Two pale leaves",
         "img": "/assets/studio/two-pale-leaves.webp"
       },
       {
-        "label": "Nature’s self-portrait",
+        "alt": "Nature’s self-portrait",
         "img": "/assets/studio/self-portrait.webp"
       },
       {
-        "label": "Amber foliage",
+        "alt": "Amber foliage",
         "img": "/assets/studio/amber-foliage.webp"
       },
       {
-        "label": "White ridge",
+        "alt": "White ridge",
         "img": "/assets/studio/white-ridge.webp"
       },
       {
-        "label": "Branch in violet",
+        "alt": "Branch in violet",
         "img": "/assets/studio/branch-in-violet.webp"
       },
       {
-        "label": "Suspended canopy",
+        "alt": "Suspended canopy",
         "img": "/assets/studio/suspended-canopy.webp"
       },
       {
-        "label": "Reflected tree",
+        "alt": "Reflected tree",
         "img": "/assets/studio/reflection.webp"
       },
       {
-        "label": "Waterline",
+        "alt": "Waterline",
         "img": "/assets/studio/waterline.webp"
       },
       {
-        "label": "Floating grove",
+        "alt": "Floating grove",
         "img": "/assets/studio/floating-grove.webp"
       },
       {
-        "label": "Red aperture",
+        "alt": "Red aperture",
         "img": "/assets/studio/red-aperture.webp"
       },
       {
-        "label": "Leaf outline",
+        "alt": "Leaf outline",
         "img": "/assets/studio/leaf-outline.webp"
       }
     ]
@@ -66,61 +66,61 @@
     "interval": 8600,
     "slides": [
       {
-        "label": "Walking figure",
+        "alt": "Walking figure",
         "img": "/assets/studio/walking.webp",
         "video": "/assets/studio/walking.mp4"
       },
       {
-        "label": "At the opening",
+        "alt": "At the opening",
         "img": "/assets/studio/time-09d881f6-1.webp"
       },
       {
-        "label": "Profile in orange",
+        "alt": "Profile in orange",
         "img": "/assets/studio/time-28112092-0.webp"
       },
       {
-        "label": "Glass on the horizon",
+        "alt": "Glass on the horizon",
         "img": "/assets/studio/time-18b3184d-0.webp"
       },
       {
-        "label": "Pinched column",
+        "alt": "Pinched column",
         "img": "/assets/studio/time-55c0f905-0.webp"
       },
       {
-        "label": "Woven silhouette",
+        "alt": "Woven silhouette",
         "img": "/assets/studio/time-97b5a009-0.webp"
       },
       {
-        "label": "When Time Melts",
+        "alt": "When Time Melts",
         "img": "/assets/studio/when-time-melts.webp",
         "video": "/assets/studio/time-melts.mp4"
       },
       {
-        "label": "Pink cross-section",
+        "alt": "Pink cross-section",
         "img": "/assets/studio/time-5b5481ff-0.webp"
       },
       {
-        "label": "Contact point",
+        "alt": "Contact point",
         "img": "/assets/studio/time-daf645a7-2.webp"
       },
       {
-        "label": "Hourglass landscape",
+        "alt": "Hourglass landscape",
         "img": "/assets/studio/time-b20dbab3-0.webp"
       },
       {
-        "label": "Switchback",
+        "alt": "Switchback",
         "img": "/assets/studio/time-daeb4b90-2.webp"
       },
       {
-        "label": "Arc of light",
+        "alt": "Arc of light",
         "img": "/assets/studio/time-dc7465ab-0.webp"
       },
       {
-        "label": "White current",
+        "alt": "White current",
         "img": "/assets/studio/time-dc7465ab-1.webp"
       },
       {
-        "label": "Spilled hourglass",
+        "alt": "Spilled hourglass",
         "img": "/assets/studio/time-3ab55891-0.webp"
       }
     ]

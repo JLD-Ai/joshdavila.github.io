@@ -26,8 +26,7 @@ for (const tile of document.querySelectorAll('.studio-tile')) {
     frames[index].hidden = true;
     index = (index + direction + frames.length) % frames.length;
     frames[index].hidden = false;
-    tile.querySelector('.studio-number').textContent = index + 1;
-    tile.querySelector('.studio-label').textContent = frames[index].dataset.label;
+    tile.querySelector('.studio-number').textContent = String(index + 1).padStart(2, '0');
     schedule();
   }
   for (const button of tile.querySelectorAll('[data-step]')) {

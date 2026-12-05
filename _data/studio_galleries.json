@@ -71,20 +71,24 @@
         "video": "/assets/studio/walking.mp4"
       },
       {
-        "label": "Red medallion",
-        "img": "/assets/studio/red-medallion.webp"
+        "label": "At the opening",
+        "img": "/assets/studio/time-09d881f6-1.webp"
       },
       {
-        "label": "Lunar plain",
-        "img": "/assets/studio/lunar-plain.webp"
+        "label": "Profile in orange",
+        "img": "/assets/studio/time-28112092-0.webp"
       },
       {
-        "label": "Passing profile",
-        "img": "/assets/studio/passing-profile.webp"
+        "label": "Glass on the horizon",
+        "img": "/assets/studio/time-18b3184d-0.webp"
       },
       {
-        "label": "Citrus headdress",
-        "img": "/assets/studio/citrus-headdress.webp"
+        "label": "Pinched column",
+        "img": "/assets/studio/time-55c0f905-0.webp"
+      },
+      {
+        "label": "Woven silhouette",
+        "img": "/assets/studio/time-97b5a009-0.webp"
       },
       {
         "label": "When Time Melts",
@@ -92,36 +96,32 @@
         "video": "/assets/studio/time-melts.mp4"
       },
       {
-        "label": "Colour field",
-        "img": "/assets/studio/colour-field.webp"
+        "label": "Pink cross-section",
+        "img": "/assets/studio/time-5b5481ff-0.webp"
       },
       {
-        "label": "Silver moons",
-        "img": "/assets/studio/silver-moons.webp"
+        "label": "Contact point",
+        "img": "/assets/studio/time-daf645a7-2.webp"
       },
       {
-        "label": "Signal portrait",
-        "img": "/assets/studio/signal-portrait.webp"
+        "label": "Hourglass landscape",
+        "img": "/assets/studio/time-b20dbab3-0.webp"
       },
       {
-        "label": "Sliced still life",
-        "img": "/assets/studio/sliced-still-life.webp"
+        "label": "Switchback",
+        "img": "/assets/studio/time-daeb4b90-2.webp"
       },
       {
-        "label": "City fragments",
-        "img": "/assets/studio/city-fragments.webp"
+        "label": "Arc of light",
+        "img": "/assets/studio/time-dc7465ab-0.webp"
       },
       {
-        "label": "Stitched face",
-        "img": "/assets/studio/stitched-face.webp"
+        "label": "White current",
+        "img": "/assets/studio/time-dc7465ab-1.webp"
       },
       {
-        "label": "Mechanical garden",
-        "img": "/assets/studio/mechanical-garden.webp"
-      },
-      {
-        "label": "Pigment field",
-        "img": "/assets/studio/pigment-field.webp"
+        "label": "Spilled hourglass",
+        "img": "/assets/studio/time-3ab55891-0.webp"
       }
     ]
   }

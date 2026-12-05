@@ -25,19 +25,21 @@ The first five source jobs are recorded in the prior preview commit 365eeaa.
 
 ## Cut & Grain
 
+Selections from the When Time Melts series. Individual slide captions are descriptive labels.
+
 | Display label | Source |
 |---|---|
-| Walking figure | [Midjourney](https://www.midjourney.com/jobs/3590b66b-a70c-4904-90e6-b2c99b5d0fcf?index=0) |
-| Red medallion | `N1FTey_The_Politician_in_the_style_of_pop_surrealist_figurative_38a9babf-9ac6-4ad3-8f2c-51dd3e69733e.png` |
-| Lunar plain | `n1ftey.ai_a_hypermaximal_digital_collage_with_the_following_com_1a1265ca-1983-4b28-af32-647b85b3bfa6.png` |
-| Passing profile | `n1ftey.ai_an_abstract_colorful_collage_in_various_colors_in_the_d820d614-bb6c-49b1-94d0-ac86cc29965c.png` |
-| Citrus headdress | `N1FTey_grapefruit_surrealism_a_surreal_collage_of_hyper-realist_3ec606d1-db37-41c0-96e0-af2c3f34233d.png` |
-| When Time Melts | [Midjourney](https://www.midjourney.com/jobs/1f3a694f-4b18-424b-bef7-d4885cdca99a?index=0) |
-| Colour field | `N1FTey_1_million_colorful_squares_collaged_together_a4e3f3d7-9f1a-4b2c-b75f-cc065700d6c8.png` |
-| Silver moons | `n1ftey.ai_An_illustration_of_A_collage_featuring_multiple_moons_95cae74f-eb35-4975-9b7e-54badd5adc8f.png` |
-| Signal portrait | `n1ftey.ai_A_digital_collage_of_various_shapes_and_forms_creatin_94ad0522-62e0-4e95-a932-90e8fbcc2433.png` |
-| Sliced still life | `N1FTey_grapefruit_surrealism_a_surreal_collage_of_hyper-realist_7111b8fd-7e7c-4242-aed3-fc654e88da5d.png` |
-| City fragments | `N1FTey_a_digital_collage_of_maximal_depth_and_colors_unqie_styl_9139f421-0e39-40a9-9ae0-539b6cbd8a9b.png` |
-| Stitched face | `N1FTey_The_Politician_in_the_style_of_pop_surrealist_figurative_07d52ca1-3000-4711-9bcf-6fc3ab8fd69c.png` |
-| Mechanical garden | `n1ftey.ai_An_avant-garde_collage_of_a_chameleon_and_dandelion_d_7f98f70b-91cf-4d59-b41e-2e81cc2eeb00.png` |
-| Pigment field | `N1FTey_1_million_colorful_squares_collaged_together_8605ac2a-882f-4d76-8478-f2ce973b24ae.png` |
+| Walking figure | [Midjourney source](https://www.midjourney.com/jobs/3590b66b-a70c-4904-90e6-b2c99b5d0fcf?index=0) |
+| At the opening | [Midjourney source](https://www.midjourney.com/jobs/09d881f6-7274-4af1-b391-5bde838e6a37?index=1) |
+| Profile in orange | [Midjourney source](https://www.midjourney.com/jobs/28112092-593b-49c3-a79f-43102c59f2b9?index=0) |
+| Glass on the horizon | [Midjourney source](https://www.midjourney.com/jobs/18b3184d-fc18-40fc-b714-03d8623ea617?index=0) |
+| Pinched column | [Midjourney source](https://www.midjourney.com/jobs/55c0f905-bb2f-4dc8-996c-b4f365363a47?index=0) |
+| Woven silhouette | [Midjourney source](https://www.midjourney.com/jobs/97b5a009-b6fe-43a6-935a-a8106ba5f099?index=0) |
+| When Time Melts | [Midjourney source](https://www.midjourney.com/jobs/1f3a694f-4b18-424b-bef7-d4885cdca99a?index=0) |
+| Pink cross-section | [Midjourney source](https://www.midjourney.com/jobs/5b5481ff-68c3-4e3a-ab37-54afad97f75d?index=0) |
+| Contact point | [Midjourney source](https://www.midjourney.com/jobs/daf645a7-2e33-47aa-9f04-39f00a5bbeb9?index=2) |
+| Hourglass landscape | [Midjourney source](https://www.midjourney.com/jobs/b20dbab3-38c1-4ae6-920c-581722332273?index=0) |
+| Switchback | [Midjourney source](https://www.midjourney.com/jobs/daeb4b90-f1bc-42e3-9e4e-51f0ef2158e8?index=2) |
+| Arc of light | [Midjourney source](https://www.midjourney.com/jobs/dc7465ab-4720-41cf-ab69-48a14e8e5277?index=0) |
+| White current | [Midjourney source](https://www.midjourney.com/jobs/dc7465ab-4720-41cf-ab69-48a14e8e5277?index=1) |
+| Spilled hourglass | [Midjourney source](https://www.midjourney.com/jobs/3ab55891-f23a-4536-82df-0b03b47b8bd0?index=0) |

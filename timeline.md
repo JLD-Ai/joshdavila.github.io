@@ -4,9 +4,8 @@ permalink: /timeline/
 description: Chronological record of Josh Davila's projects, exhibitions, publications, advocacy, and professional milestones.
 ---
 <section class="hero">
-  <p class="eyebrow">Career timeline</p>
-  <h1>A chronological record generated from the master data.</h1>
-  <p class="lede">This page expands as records are verified. It is generated from project, writing, exhibition, and advocacy milestone data.</p>
+  <p class="eyebrow">Timeline</p>
+  <h1>Art, writing, and organizing</h1>
 </section>
 
 <section class="section">
